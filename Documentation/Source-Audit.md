@@ -11,7 +11,7 @@
 
 All four public GitHub repositories under `https://github.com/Chida-46` were cloned and inspected at the file level (code, notebooks, SQL scripts, Excel workbooks, Word documents, PowerPoint slides, and PNG visualizations).
 
-- **Workspace Status:** The local workspace (`apex_task_5`) was initially empty. The master portfolio repository `Chidananda-M-DataAnalyst-Internship-Portfolio` was scaffolded locally without modifying any of the four original repositories.
+- **Workspace Status:** The local workspace (`apex_task_5`) was initially empty. The master portfolio repository `apex_task_5` was scaffolded locally without modifying any of the four original repositories.
 - **LinkedIn References:** LinkedIn post URLs require authenticated session access; per safety and access-control guidelines, authentication walls were not bypassed and the four public GitHub repositories served as the primary source of truth.
 - **Data Integrity:** All numerical findings, KPIs, and statistical test results were cross-checked directly against `apexplanet_cleaned_sales.xlsx` (`1,000` rows) and `Task4_Hypothesis_Testing_Summary.xlsx`.
 
