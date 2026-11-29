@@ -1,6 +1,6 @@
 # Final Quality Assurance Report
 
-**Portfolio Repository:** `Chidananda-M-DataAnalyst-Internship-Portfolio`  
+**Portfolio Repository:** `apex_task_5`  
 **Owner:** Chidananda M  
 **Organization:** ApexPlanet Software Pvt Ltd  
 
