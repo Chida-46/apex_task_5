@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chidananda M | Data Analyst Internship Portfolio</title>
+  <meta name="description" content="Data Analyst Internship Capstone Portfolio of Chidananda M at ApexPlanet Software Pvt Ltd — Python, SQL, Power BI, DAX, and Statistical Validation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">Chidananda<span> M</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#journey">Journey</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#gallery">Visualizations</a>
+        <a href="#deliverables">Reports</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- A. Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">ApexPlanet Software Pvt Ltd &bull; Data Analyst Internship Capstone</span>
+          <h1>Chidananda M</h1>
+          <p class="hero-subtitle">Data Analyst turning raw transactional data into statistically validated business decisions across Python, MySQL, Excel, and Power BI.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="Reports/Internship-Final-Report.pdf" class="btn btn-secondary" target="_blank" rel="noopener">Final Report (PDF)</a>
+            <a href="https://github.com/Chida-46" class="btn btn-ghost" target="_blank" rel="noopener">GitHub Profile</a>
+          </div>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <span class="metric-val">139.40M MU</span>
+            <span class="metric-lbl">Verified Total Revenue</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val">1,000 / 992</span>
+            <span class="metric-lbl">Rows / Distinct Orders</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val">947</span>
+            <span class="metric-lbl">Distinct Customer IDs</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val">5 Tests</span>
+            <span class="metric-lbl">Hypothesis Validation (&alpha;=0.05)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. About Me -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">About Me</span>
+          <h2>Analytical Rigor From Raw Data to Executive Storytelling</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Professional Introduction</h3>
+            <p>I am <strong>Chidananda M</strong>, a Data Analyst focused on building transparent, reproducible analytics pipelines. During my Data Analyst Internship at <strong>ApexPlanet Software Pvt Ltd</strong>, I executed a four-stage retail sales capstone spanning 1,000 transaction records across 8 Indian commercial hubs.</p>
+            <p>Rather than stopping at descriptive dashboards, I audited data-quality anomalies across tools and used formal hypothesis testing to prove that revenue leads in Electronics and the 36&ndash;45 age cohort are driven by transaction volume rather than higher per-order spend.</p>
+          </div>
+          <div class="about-card highlight-card">
+            <h3>Core Audit Principles</h3>
+            <ul class="clean-list">
+              <li><strong>Monetary Units (MU):</strong> Reported strictly in MU because the raw Excel source contains no ISO currency symbol.</li>
+              <li><strong>Granularity Clarity:</strong> Documented both 1,000 transaction rows (139,399.44 MU/row) and 992 distinct orders (140,523.63 MU/order).</li>
+              <li><strong>Collision Transparency:</strong> Flagged 47 Customer ID collisions and partial Jan 2026 data (5 orders on 2026-01-01).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. Internship Journey -->
+    <section id="journey" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Internship Journey</span>
+          <h2>Four-Task Capstone Progression</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="step-num">01</span>
+            <h3>Data Cleaning &amp; Preprocessing</h3>
+            <p>Imputed 20 missing ages and 13 missing cities, standardized dates, disambiguated 8 repeated Order IDs, and verified 0 sales calculation mismatches.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="step-num">02</span>
+            <h3>EDA &amp; SQL Business Intelligence</h3>
+            <p>Built a normalized MySQL schema (<code>apexplanet_eda</code>), resolved colliding customer names before joins, and created a 4-chart Excel BI dashboard.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="step-num">03</span>
+            <h3>Customer Segmentation &amp; Power BI</h3>
+            <p>Authored 5 DAX KPIs in <code>apex.pbix</code>, analyzed age-group segmentation (36&ndash;45 leading at 31.53M MU), and documented 47 ID collisions.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="step-num">04</span>
+            <h3>Statistical Validation &amp; Storytelling</h3>
+            <p>Executed 5 paired parametric &amp; non-parametric hypothesis tests, uncovered the Volume vs. Value Fallacy, and reconciled all cross-task discrepancies.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Featured Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Featured Projects</span>
+          <h2>Four Verified Internship Deliverables</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <img src="Media/Project-Visualizations/01_overall_sales_distribution.png" alt="Task 1 Sales Distribution" loading="lazy" />
+            <div class="project-body">
+              <span class="project-badge">Task 1 &bull; Data Hygiene</span>
+              <h3>Sales Data Cleaning &amp; Preprocessing</h3>
+              <p>Cleaned 1,000 raw sales rows in Python, preserved original Order IDs, engineered time/age features, and exported validated CSV/XLSX outputs.</p>
+              <div class="tech-tags">
+                <span>Python</span><span>Pandas</span><span>NumPy</span><span>openpyxl</span><span>Jupyter</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Chida-46/apex_task_1" target="_blank" rel="noopener" class="btn btn-sm btn-primary">GitHub Repo</a>
+                <a href="Projects/Task-1-Data-Cleaning/README.md" class="btn btn-sm btn-outline">Documentation</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="Media/Project-Visualizations/02_monthly_sales_trend.png" alt="Task 2 Monthly Sales Trend" loading="lazy" />
+            <div class="project-body">
+              <span class="project-badge">Task 2 &bull; EDA &amp; SQL BI</span>
+              <h3>Exploratory Analysis &amp; Business Intelligence</h3>
+              <p>Combined Python EDA, a 271-line MySQL script with relational join reconciliation, and a 6-sheet Excel dashboard with 4 native charts.</p>
+              <div class="tech-tags">
+                <span>Python</span><span>MySQL</span><span>SQL</span><span>Excel</span><span>Pandas</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Chida-46/apex_task_2" target="_blank" rel="noopener" class="btn btn-sm btn-primary">GitHub Repo</a>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7516518837358624769/" target="_blank" rel="noopener" class="btn btn-sm btn-outline">LinkedIn Post</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="Media/Project-Visualizations/06_customer_age_group_revenue_and_aov.png" alt="Task 3 Customer Age Group Revenue" loading="lazy" />
+            <div class="project-body">
+              <span class="project-badge">Task 3 &bull; Power BI &amp; DAX</span>
+              <h3>Customer Segmentation &amp; Power BI Dashboard</h3>
+              <p>Built <code>apex.pbix</code> with 5 core DAX KPIs and age-group segmentation, paired with a 12-section deep-dive report. (Opens in Power BI Desktop.)</p>
+              <div class="tech-tags">
+                <span>Power BI</span><span>DAX</span><span>Data Modeling</span><span>Excel</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Chida-46/apex_task_3" target="_blank" rel="noopener" class="btn btn-sm btn-primary">GitHub Repo</a>
+                <a href="https://www.linkedin.com/posts/chidananda-m-8a2791341_apexplanet-internship-task3-activity-7525933016863440896-9jUk" target="_blank" rel="noopener" class="btn btn-sm btn-outline">LinkedIn Post</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="Media/Project-Visualizations/09_hypothesis1_category_sales_ci.png" alt="Task 4 Hypothesis 1 Confidence Intervals" loading="lazy" />
+            <div class="project-body">
+              <span class="project-badge">Task 4 &bull; Statistical Validation</span>
+              <h3>Data Storytelling &amp; Hypothesis Testing</h3>
+              <p>Executed 5 formal hypothesis tests (&alpha;=0.05), proved the Volume vs. Value Fallacy (ANOVA p=0.5803), and reconciled 6 cross-task data issues.</p>
+              <div class="tech-tags">
+                <span>SciPy</span><span>Statsmodels</span><span>Matplotlib</span><span>Seaborn</span><span>ReportLab</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Chida-46/apex_task_4" target="_blank" rel="noopener" class="btn btn-sm btn-primary">GitHub Repo</a>
+                <a href="https://lnkd.in/p/dbZfft-v" target="_blank" rel="noopener" class="btn btn-sm btn-outline">Presentation Post</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Verified Competencies</span>
+          <h2>Technical Skills Evidenced by Project Work</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Data Analytics</h3>
+            <ul>
+              <li>Data Exploration &amp; Profiling</li>
+              <li>Data Cleaning &amp; Imputation</li>
+              <li>Arithmetic &amp; Join Validation</li>
+              <li>Exploratory Data Analysis</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Programming &amp; Databases</h3>
+            <ul>
+              <li>Python 3, Pandas, NumPy</li>
+              <li>Jupyter Notebook</li>
+              <li>SQL &amp; MySQL Normalization</li>
+              <li>Collision &amp; Fan-Out Auditing</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>BI &amp; Visualization</h3>
+            <ul>
+              <li>Power BI Desktop &amp; DAX</li>
+              <li>Microsoft Excel &amp; openpyxl</li>
+              <li>Matplotlib &amp; Seaborn (300 DPI)</li>
+              <li>Executive Storytelling</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Statistical Analysis</h3>
+            <ul>
+              <li>ANOVA &amp; Kruskal-Wallis</li>
+              <li>Chi-Square GoF &amp; Independence</li>
+              <li>Welch's t-test &amp; Mann-Whitney U</li>
+              <li>95% CIs &amp; Effect Sizes (&eta;&sup2;, w, d, V)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Visualization Gallery -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Visualization Gallery</span>
+          <h2>Analytical Charts &amp; Hypothesis Evidence</h2>
+          <div class="filter-bar" role="group" aria-label="Filter visualizations">
+            <button class="filter-btn active" data-filter="all">All (8)</button>
+            <button class="filter-btn" data-filter="eda">EDA &amp; Trends</button>
+            <button class="filter-btn" data-filter="stats">Hypothesis Tests</button>
+          </div>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item" data-cat="eda">
+            <img src="Media/Project-Visualizations/03_category_revenue_and_volume.png" alt="Category Revenue and Volume" loading="lazy" />
+            <figcaption>Category Revenue Share (36.43%) vs. Row Volume (35.40%)</figcaption>
+          </figure>
+          <figure class="gallery-item" data-cat="eda">
+            <img src="Media/Project-Visualizations/04_product_performance_revenue_vs_quantity.png" alt="Product Performance" loading="lazy" />
+            <figcaption>Product Performance: Laptop (Revenue) vs. Mobile (Units)</figcaption>
+          </figure>
+          <figure class="gallery-item" data-cat="eda">
+            <img src="Media/Project-Visualizations/05_city_sales_performance.png" alt="City Sales Performance" loading="lazy" />
+            <figcaption>City-Wise Revenue Led by Patna (19.29M MU)</figcaption>
+          </figure>
+          <figure class="gallery-item" data-cat="eda">
+            <img src="Media/Project-Visualizations/07_gender_spending_and_category_preference.png" alt="Gender Spending" loading="lazy" />
+            <figcaption>Gender Spending Parity &amp; Category Distribution</figcaption>
+          </figure>
+          <figure class="gallery-item" data-cat="stats">
+            <img src="Media/Project-Visualizations/08_correlation_matrix_heatmap.png" alt="Correlation Heatmap" loading="lazy" />
+            <figcaption>Correlation Matrix Heatmap</figcaption>
+          </figure>
+          <figure class="gallery-item" data-cat="stats">
+            <img src="Media/Project-Visualizations/10_hypothesis2_category_frequency_gof.png" alt="Hypothesis 2 Chi-Square" loading="lazy" />
+            <figcaption>H2: Category Frequency Chi-Square Goodness-of-Fit (p &lt; 0.001)</figcaption>
+          </figure>
+          <figure class="gallery-item" data-cat="stats">
+            <img src="Media/Project-Visualizations/11_hypothesis3_age_group_ci.png" alt="Hypothesis 3 Age Group CIs" loading="lazy" />
+            <figcaption>H3: Age-Group Spend Parity 95% CIs (p = 0.9833)</figcaption>
+          </figure>
+          <figure class="gallery-item" data-cat="stats">
+            <img src="Media/Project-Visualizations/12_hypothesis4_gender_sales_diff.png" alt="Hypothesis 4 Gender Sales Diff" loading="lazy" />
+            <figcaption>H4: Gender Spend Parity Welch's t-test (p = 0.4950)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. Reports and Presentations -->
+    <section id="deliverables" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Reports &amp; Presentations</span>
+          <h2>Capstone Documentation Suite</h2>
+        </div>
+        <div class="deliverables-grid">
+          <a href="Reports/Internship-Final-Report.pdf" class="deliv-card" target="_blank" rel="noopener">
+            <span class="deliv-type">PDF Report</span>
+            <h3>Final Internship Report</h3>
+            <p>12-chapter comprehensive report covering Tasks 1&ndash;4, methodology, and audit findings.</p>
+          </a>
+          <a href="Reports/Internship-Final-Report.docx" class="deliv-card">
+            <span class="deliv-type">DOCX Report</span>
+            <h3>Editable Final Report</h3>
+            <p>Formatted Word version of the 12-chapter internship report for review and editing.</p>
+          </a>
+          <a href="Presentation/Final-Internship-Presentation.pptx" class="deliv-card">
+            <span class="deliv-type">PPTX Deck</span>
+            <h3>Final Presentation (18 Slides)</h3>
+            <p>Executive slide deck integrating all four tasks, hypothesis results, and recommendations.</p>
+          </a>
+          <a href="Documentation/Data-Quality-Audit.md" class="deliv-card">
+            <span class="deliv-type">Audit Trail</span>
+            <h3>Cross-Project Data Quality Audit</h3>
+            <p>Detailed reconciliation of Order IDs, MU currency, age boundaries, and ID collisions.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Contact -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-inner">
+        <div>
+          <span class="section-tag">Contact</span>
+          <h2>Connect With Chidananda M</h2>
+          <p>Open to Data Analyst opportunities and analytical collaborations.</p>
+        </div>
+        <div class="contact-links">
+          <a href="https://github.com/Chida-46" target="_blank" rel="noopener" class="btn btn-primary">GitHub: Chida-46</a>
+          <a href="https://www.linkedin.com/in/chidananda-m-8a2791341/" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn Profile</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Chidananda M &bull; ApexPlanet Software Pvt Ltd Data Analyst Internship Portfolio</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close modal">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCap"></p>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
