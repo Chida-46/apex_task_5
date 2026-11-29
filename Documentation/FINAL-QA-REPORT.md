@@ -40,5 +40,5 @@
 
 ## 4. Deployment Readiness
 
-- **Local Git Repository:** Ready to push to `https://github.com/Chida-46/Chidananda-M-DataAnalyst-Internship-Portfolio` upon user approval.
+- **Local Git Repository:** Pushed to `https://github.com/Chida-46/apex_task_5` (`main` branch).
 - **GitHub Pages:** Ready to enable from the `main` branch root (`/`) once pushed.

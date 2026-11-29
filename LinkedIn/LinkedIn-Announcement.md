@@ -25,6 +25,6 @@ Here is a summary of what I built and verified:
 Thank you to **ApexPlanet Software Pvt Ltd** for this hands-on learning opportunity.
 
 Explore the complete consolidated portfolio—including standardized project documentation, final report, presentation, and portfolio website—on GitHub:  
-https://github.com/Chida-46/Chidananda-M-DataAnalyst-Internship-Portfolio
+https://github.com/Chida-46/apex_task_5
 
 #DataAnalytics #DataAnalyst #ApexPlanet #Python #SQL #MySQL #PowerBI #DAX #Excel #StatisticalAnalysis #HypothesisTesting #DataStorytelling #Portfolio
